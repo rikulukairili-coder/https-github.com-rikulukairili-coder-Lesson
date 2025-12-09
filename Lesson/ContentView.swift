@@ -8,12 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
+    
+    @State private var count=0
+    @State private var inOn = false
+    @State private var name = ""
+    var body: some View
+    {
         VStack {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
+            Button(action:{
+                print("tap Buutton")
+        }) {
+            HStack{
+                Text("Link");
+            }
+        }
+            
         }
         .padding()
     }
